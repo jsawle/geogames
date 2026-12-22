@@ -13,6 +13,7 @@ Two cities. Which is closer to its pole, north or south? Pick one, bet your baub
 - `cities.es.js`, `cities.hu.js`, `cities.uk.js`: Spanish, Hungarian and Ukrainian city text
 - `lang.js`: all other text in English, Spanish, Hungarian and Ukrainian
 - `land.js`: coastlines shown until the imagery loads
+- `version.json`: the current version; change it with every release so open copies update themselves
 - `vendor/`: three.js (MIT licence)
 
 No build step. To run it locally, serve this folder with any web server.
